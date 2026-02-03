@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Receiver/Receiver.csproj" Id="b49fc2f9-408d-4432-a644-b790ebef7d6a" />
+  <Project Path="WireSkark/WireSkark.csproj" />
+</Solution>
